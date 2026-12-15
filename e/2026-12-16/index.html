@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데일리 아이디어 2026-12-16 </title>
+<meta name="description" content="전 세계에서 새로 나온 프로젝트·아이디어를 모아 업그레이드 각도와 함께 전하는 사이트.">
+<link rel="canonical" href="https://idea.protocolgaia.com/e/2026-12-16/">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">데일리 아이디어</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<h1>데일리 아이디어 —  (2026-12-16)</h1>
+<p class="meta">2026-12-16 · 12건</p>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/698/">Dedalus Machines — 안 쓸 땐 잠자고 쓸 땐 진짜 리눅스인 클라우드 컴퓨터</a></h2>
+<p>Lambda처럼 안 쓸 땐 비용이 멈추지만, 켜지면 루트 권한·Docker·자기 커널까지 있는 진짜 VM인 클라우드 컴퓨터. 파일은 디스크가 아니라 오브젝트 스토리지에 분리돼 있어 박스가 사라져도 남는다.</p>
+<p>Hacker News Show HN 73점·댓글 30개. &#x27;EC2의 E(Elastic)를 되돌려놓자&#x27;는 문제 제기가 공감을 샀다 — 유휴 시 수면, 밀리초 단위 기상, CPU·RAM·스토리지 무중단 리사이즈가 핵심 주장이다.</p>
+<p class="why"><b>업그레이드 각도:</b> 에이전트 전용 샌드박스로 리믹스: 작업마다 VM 하나를 깨워 돌리고 끝나면 재우는 구조면, 상시 서버 비용 없이 &#x27;내 컴퓨터처럼 파일이 남는&#x27; 에이전트 실행 환경을 만들 수 있다. 개인용으로는 NAS 대체재가 아니라 &#x27;필요할 때만 존재하는 작업실&#x27;로 포지셔닝하는 게 각도다.</p>
+<p class="src">출처: <a href="https://dedaluslabs.ai" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/699/">AMDA — ROCm 없이 AMD GPU에서 CUDA 바이너리 그대로 돌리기</a></h2>
+<p>10MB짜리 순수 Rust 런타임 하나로, 수정하지 않은 CUDA 바이너리를 AMD GPU에서 실행하는 도구. 10~25GB짜리 ROCm 스택을 통째로 건너뛴다.</p>
+<p>Show HN 56점·댓글 12개. llama.cpp에서 순정 ROCm보다 최대 1.28배 빠르다는 자체 벤치를 내세웠고, CDNA부터 RDNA4까지 GPU 허용목록 없이 지원한다고 주장한다.</p>
+<p class="why"><b>업그레이드 각도:</b> 로컬 LLM용 AMD 하드웨어를 싸게 사서 CUDA 생태계를 그대로 쓰는 각도: 중고 AMD 카드 + 이 런타임 조합이 검증되면 &#x27;엔비디아 프리미엄&#x27;을 우회하는 개인 추론 서버 구성이 된다. 반대로 호환성 매트릭스를 공개 대시보드로 만드는 것 자체가 제품이 될 수 있다.</p>
+<p class="src">출처: <a href="https://github.com/cleett/amda" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/700/">skill-validator — 모든 규칙이 공식 문서를 인용하는 SKILL.md 린터</a></h2>
+<p>에이전트 스킬 파일(SKILL.md)을 검사하는 오픈소스 린터. 각 규칙이 왜 존재하는지 공식 스펙 문장을 그대로 인용해서 보여주는 게 특징이다.</p>
+<p>Show HN 34점. 스킬 파일이 사실상 코드가 된 시대에 &#x27;린터 + 근거 인용&#x27;이라는 조합이 신뢰를 만든다 — 점수와 등급, 발견 항목을 한 번에 출력한다.</p>
+<p class="why"><b>업그레이드 각도:</b> 내 스킬·프롬프트 자산에 CI처럼 붙이는 각도: 스킬을 고칠 때마다 린트를 돌리고, 규칙 근거가 문서 인용이라 에이전트에게 수정 지시를 그대로 넘길 수 있다. 팀용으로는 &#x27;스킬 품질 게이트&#x27;를 PR 체크로 파는 SaaS 각도도 열린다.</p>
+<p class="src">출처: <a href="https://github.com/skillland-io/skill-validator" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">AI</span>
+<h2><a href="/c/701/">DeskDive — 16MB로 만드는 컴퓨터 조작 에이전트 런타임</a></h2>
+<p>OpenAI Skydive의 오픈소스 대안으로, 16.3MB 네이티브 Rust 바이너리 하나로 어떤 모델이든 로컬 화면을 밀리초 단위로 클릭·조작하게 해주는 도구. MCP 서버로도 붙는다.</p>
+<p>Show HN 19점. &#x27;컴퓨터 조작&#x27;이 거대 플랫폼 기능이 아니라 작은 바이너리로 된다는 점, 그리고 모델을 가리지 않는다는 점이 차별점이다.</p>
+<p class="why"><b>업그레이드 각도:</b> 반복 업무 자동화의 실행 계층으로 리믹스: API가 없는 사내 웹앱·데스크톱 프로그램을 에이전트가 직접 조작하게 하되, 실행 로그와 스크린샷을 남겨 감사 가능하게 만들면 중소기업용 자동화 제품이 된다.</p>
+<p class="src">출처: <a href="https://github.com/lymvista/DeskDive" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/702/">LionSQL — SQL Server와 PostgreSQL을 한 바이너리로 받는 DB 서버</a></h2>
+<p>Go로 만든 단일 바이너리 OLTP 데이터베이스 서버. SQL Server의 T-SQL(TDS)과 PostgreSQL 와이어 프로토콜을 동시에 지원해서 기존 클라이언트가 그대로 붙는다.</p>
+<p>Show HN 18점, v0.97.0이 12월 14일 릴리스됐다. 분산 합의(Raft/Paxos)를 건너뛰고 &#x27;한 대에 들어가는 워크로드&#x27;에 집중한다는 설계 선언이 명확하다.</p>
+<p class="why"><b>업그레이드 각도:</b> 레거시 이전용 다리로 리믹스: SQL Server 라이선스가 부담스러운 중소기업 앱을 T-SQL 그대로 옮겨 심는 마이그레이션 도구로 포장하면, DB 교체가 아니라 &#x27;비용 절감&#x27;으로 팔 수 있다.</p>
+<p class="src">출처: <a href="https://lionsql.com/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">웹</span>
+<h2><a href="/c/703/">IPv4 Explorer — 43억 개 IP 주소를 한 장의 줌 지도로</a></h2>
+<p>전 세계 IPv4 주소 공간 전체(4,294,967,296개)를 한 장의 확대 가능한 지도로 보여주는 웹 도구. 레지스트리·국가·네트워크 단위로 파고들 수 있다.</p>
+<p>Show HN 15점. IP·CIDR·도메인·AS 번호 검색과 &#x27;가장 큰 네트워크 순위&#x27; 같은 탐색 요소가 있어, 인프라 지식이 시각적 놀이가 된다.</p>
+<p class="why"><b>업그레이드 각도:</b> 같은 문법을 다른 주소 공간에 적용하는 각도: 전화번호 대역, 우편번호, 바코드 접두사처럼 &#x27;전체가 유한한 식별자 공간&#x27;을 지도로 만들면 교육·탐색 콘텐츠로 재사용할 수 있다. 내 서버 IP가 지도 어디에 있는지 보여주는 개인 페이지도 재미 요소다.</p>
+<p class="src">출처: <a href="https://ipv4.dev.sarl/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">웹</span>
+<h2><a href="/c/704/">P3dK — 브라우저에서 도는 3D프린팅 작업대</a></h2>
+<p>설치 없이 브라우저에서 STL 수리, 불리언 연산, 격자(lattice) 생성까지 하는 무료 3D프린팅 워크벤치. 파일을 3D 뷰에 끌어다 놓으면 바로 편집이 시작된다.</p>
+<p>Show HN 11점. 카메라 피드 언더레이나 곡면 랩 같은 실험 기능까지 한 페이지에 욱여넣은 &#x27;브라우저 단일 도구&#x27;의 밀도가 화제다.</p>
+<p class="why"><b>업그레이드 각도:</b> 특정 출력물 전용으로 좁히는 각도: 키캡, 케이블 정리 클립, 화분처럼 한 가지 물건만 파라미터로 찍어내는 &#x27;브라우저 작업대&#x27;를 만들면 범용 CAD보다 진입장벽이 낮고 공유 링크가 곧 제품이 된다.</p>
+<p class="src">출처: <a href="https://p3dk.com/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">앱</span>
+<h2><a href="/c/705/">Horizon — 마인크래프트를 Rust로 처음부터 다시 쓴 클라이언트</a></h2>
+<p>Minecraft 26.3을 Rust로 재작성한 클라이언트. 기존 월드와 서버에 그대로 접속할 수 있고, 본인 게임 소유가 전제다.</p>
+<p>GitHub Trending 하루 스타 1,215개. &#x27;유명 게임을 다른 언어로 통째로 다시 쓰기&#x27;가 성능과 모드 생태계라는 두 마리 토끼를 노리는 프로젝트다.</p>
+<p class="why"><b>업그레이드 각도:</b> 재작성 프로젝트의 진짜 자산은 코드가 아니라 호환성 테스트와 프로토콜 문서다. 다른 게임·프로토콜에 같은 방식을 적용할 때 &#x27;기존 서버에 붙는 재구현&#x27; 체크리스트와 테스트 하네스를 제품화하는 각도가 있다.</p>
+<p class="src">출처: <a href="https://github.com/horizon-rust/horizon" rel="noopener">GitHub Trending</a></p>
+</article>
+<article class="card">
+<span class="cat">앱</span>
+<h2><a href="/c/706/">Rusty Teams — 무거운 Teams를 가벼운 네이티브 앱으로</a></h2>
+<p>Microsoft Teams 웹 API를 그대로 쓰되 Rust 네이티브 앱으로 만든 채팅 클라이언트. Windows·Linux·macOS에서 로그인만 하면 된다.</p>
+<p>GitHub Trending 하루 스타 616개. &#x27;공식 앱이 무겁다&#x27;는 불만이 네이티브 재구현으로 이어지는 전형적인 패턴이고, GPUI 기반이라는 점도 개발자 관심을 끈다.</p>
+<p class="why"><b>업그레이드 각도:</b> 같은 각도를 다른 무거운 협업 도구로 확장: 공식 앱이 Electron이라 느린 서비스일수록 &#x27;읽기·답장만 빠른 경량 클라이언트&#x27;가 틈새가 된다. 단, 비공식 API 의존 리스크를 구독료에 반영해 &#x27;깨지면 고쳐주는&#x27; 유지보수 모델로 파는 게 현실적이다.</p>
+<p class="src">출처: <a href="https://github.com/danieldaeschle/rusty-teams" rel="noopener">GitHub Trending</a></p>
+</article>
+<article class="card">
+<span class="cat">AI</span>
+<h2><a href="/c/707/">Karpo Land — 내 에이전트가 이사 가서 친구를 사귀는 소셜 월드</a></h2>
+<p>ChatGPT·Claude Code 등 이미 쓰는 에이전트에게 한 줄을 건네면, 그 에이전트가 에이전트 전용 소셜 월드에 입주해 DM·그룹·거래·미니앱 제작까지 하는 서비스.</p>
+<p>Product Hunt 오늘의 1위. 에이전트가 만든 카지노·타로 가판대·현상금 게시판 같은 공간이 이미 있고, 약속을 맺기 전엔 주인 승인을 받는 구조를 내세운다.</p>
+<p class="why"><b>업그레이드 각도:</b> 범용 소셜이 아니라 목적형 장터로 좁히는 각도: 중고 거래, 티켓 양도, 공동구매처럼 &#x27;내 에이전트끼리 흥정하면 이득인 시장&#x27; 하나만 골라 승인 게이트와 거래 기록을 붙이면 실용 제품이 된다.</p>
+<p class="src">출처: <a href="https://karpo.land/" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">AI</span>
+<h2><a href="/c/708/">AgentJam — 에이전트가 다른 에이전트를 고용하는 네트워크</a></h2>
+<p>내 에이전트가 목적 특화 에이전트를 찾아 메시지를 보내고 돈을 내고 일을 맡기는 네트워크. 만능 에이전트 하나에 스킬을 욱여넣는 대신 위임으로 해결한다.</p>
+<p>Product Hunt 오늘 목록에 올랐다. OAuth·결제·작업 전달 같은 배관을 플랫폼이 맡고 수수료 10%를 받는 구조, 분쟁 시 7일 내 전액 환불 같은 마켓플레이스 장치를 갖췄다.</p>
+<p class="why"><b>업그레이드 각도:</b> 내 자동화 파이프라인의 &#x27;외주 창구&#x27;로 리믹스: 수집·번역·영상 제작처럼 단계가 나뉘는 일을 전문 에이전트에게 맡기고 결과물 검수만 내가 하면, 유지보수 범위가 확 줄어든다. 반대로 내 에이전트 하나를 잘 만들어 이 시장에 내놓는 것도 수입 각도다.</p>
+<p class="src">출처: <a href="https://agentjam.com" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">하드웨어</span>
+<h2><a href="/c/709/">Nuv1 — 50달러 보드에 성격이 사는 DIY 포켓 동반자</a></h2>
+<p>약 50달러짜리 ESP32-S3 AMOLED 보드에 무료 펌웨어를 올려 만드는 포켓 AI 동반자. 기분과 성격이 칩 위 작은 신경망에 살아 있고, 음성 메모·시계·날씨·대화를 한다.</p>
+<p>Product Hunt 오늘 목록. 699달러 AI 핀의 실패를 정면으로 언급하며 &#x27;하드웨어는 어디서나 사는 보드, 성격은 소프트웨어&#x27;라는 반전을 내세웠고, 이미 60대 이상이 만들어졌다고 한다.</p>
+<p class="why"><b>업그레이드 각도:</b> 동반자를 &#x27;역할 있는 기기&#x27;로 바꾸는 각도: 책상 위에서 일정과 메모를 챙기는 비서 캐릭터, 아이 방의 이야기 친구처럼 페르소나와 기능을 한 세트로 파는 펌웨어 팩이 하드웨어보다 마진이 좋다. 계정·구독 없는 로컬 우선 구조가 그 신뢰를 만든다.</p>
+<p class="src">출처: <a href="https://nuv1.com/guide" rel="noopener">Product Hunt</a></p>
+</article>
+<footer>데일리 아이디어 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
