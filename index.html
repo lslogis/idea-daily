@@ -129,102 +129,102 @@
     <button type="button" data-filter="etc">기타</button>
   </nav>
   <main class="wrap">
-    <div id="editions"><!--SEO--><p class="meta">최신 회차 2026-12-16  · 12건</p>
+    <div id="editions"><!--SEO--><p class="meta">최신 회차 2026-12-17  · 12건</p>
 <article class="card">
-<span class="cat">개발도구</span>
-<h2><a href="/c/698/">Dedalus Machines — 안 쓸 땐 잠자고 쓸 땐 진짜 리눅스인 클라우드 컴퓨터</a></h2>
-<p>Lambda처럼 안 쓸 땐 비용이 멈추지만, 켜지면 루트 권한·Docker·자기 커널까지 있는 진짜 VM인 클라우드 컴퓨터. 파일은 디스크가 아니라 오브젝트 스토리지에 분리돼 있어 박스가 사라져도 남는다.</p>
-<p>Hacker News Show HN 73점·댓글 30개. &#x27;EC2의 E(Elastic)를 되돌려놓자&#x27;는 문제 제기가 공감을 샀다 — 유휴 시 수면, 밀리초 단위 기상, CPU·RAM·스토리지 무중단 리사이즈가 핵심 주장이다.</p>
-<p class="why"><b>업그레이드 각도:</b> 에이전트 전용 샌드박스로 리믹스: 작업마다 VM 하나를 깨워 돌리고 끝나면 재우는 구조면, 상시 서버 비용 없이 &#x27;내 컴퓨터처럼 파일이 남는&#x27; 에이전트 실행 환경을 만들 수 있다. 개인용으로는 NAS 대체재가 아니라 &#x27;필요할 때만 존재하는 작업실&#x27;로 포지셔닝하는 게 각도다.</p>
-<p class="src">출처: <a href="https://dedaluslabs.ai" rel="noopener">Hacker News</a></p>
-</article>
-<article class="card">
-<span class="cat">개발도구</span>
-<h2><a href="/c/699/">AMDA — ROCm 없이 AMD GPU에서 CUDA 바이너리 그대로 돌리기</a></h2>
-<p>10MB짜리 순수 Rust 런타임 하나로, 수정하지 않은 CUDA 바이너리를 AMD GPU에서 실행하는 도구. 10~25GB짜리 ROCm 스택을 통째로 건너뛴다.</p>
-<p>Show HN 56점·댓글 12개. llama.cpp에서 순정 ROCm보다 최대 1.28배 빠르다는 자체 벤치를 내세웠고, CDNA부터 RDNA4까지 GPU 허용목록 없이 지원한다고 주장한다.</p>
-<p class="why"><b>업그레이드 각도:</b> 로컬 LLM용 AMD 하드웨어를 싸게 사서 CUDA 생태계를 그대로 쓰는 각도: 중고 AMD 카드 + 이 런타임 조합이 검증되면 &#x27;엔비디아 프리미엄&#x27;을 우회하는 개인 추론 서버 구성이 된다. 반대로 호환성 매트릭스를 공개 대시보드로 만드는 것 자체가 제품이 될 수 있다.</p>
-<p class="src">출처: <a href="https://github.com/cleett/amda" rel="noopener">Hacker News</a></p>
-</article>
-<article class="card">
-<span class="cat">개발도구</span>
-<h2><a href="/c/700/">skill-validator — 모든 규칙이 공식 문서를 인용하는 SKILL.md 린터</a></h2>
-<p>에이전트 스킬 파일(SKILL.md)을 검사하는 오픈소스 린터. 각 규칙이 왜 존재하는지 공식 스펙 문장을 그대로 인용해서 보여주는 게 특징이다.</p>
-<p>Show HN 34점. 스킬 파일이 사실상 코드가 된 시대에 &#x27;린터 + 근거 인용&#x27;이라는 조합이 신뢰를 만든다 — 점수와 등급, 발견 항목을 한 번에 출력한다.</p>
-<p class="why"><b>업그레이드 각도:</b> 내 스킬·프롬프트 자산에 CI처럼 붙이는 각도: 스킬을 고칠 때마다 린트를 돌리고, 규칙 근거가 문서 인용이라 에이전트에게 수정 지시를 그대로 넘길 수 있다. 팀용으로는 &#x27;스킬 품질 게이트&#x27;를 PR 체크로 파는 SaaS 각도도 열린다.</p>
-<p class="src">출처: <a href="https://github.com/skillland-io/skill-validator" rel="noopener">Hacker News</a></p>
-</article>
-<article class="card">
-<span class="cat">AI</span>
-<h2><a href="/c/701/">DeskDive — 16MB로 만드는 컴퓨터 조작 에이전트 런타임</a></h2>
-<p>OpenAI Skydive의 오픈소스 대안으로, 16.3MB 네이티브 Rust 바이너리 하나로 어떤 모델이든 로컬 화면을 밀리초 단위로 클릭·조작하게 해주는 도구. MCP 서버로도 붙는다.</p>
-<p>Show HN 19점. &#x27;컴퓨터 조작&#x27;이 거대 플랫폼 기능이 아니라 작은 바이너리로 된다는 점, 그리고 모델을 가리지 않는다는 점이 차별점이다.</p>
-<p class="why"><b>업그레이드 각도:</b> 반복 업무 자동화의 실행 계층으로 리믹스: API가 없는 사내 웹앱·데스크톱 프로그램을 에이전트가 직접 조작하게 하되, 실행 로그와 스크린샷을 남겨 감사 가능하게 만들면 중소기업용 자동화 제품이 된다.</p>
-<p class="src">출처: <a href="https://github.com/lymvista/DeskDive" rel="noopener">Hacker News</a></p>
-</article>
-<article class="card">
-<span class="cat">개발도구</span>
-<h2><a href="/c/702/">LionSQL — SQL Server와 PostgreSQL을 한 바이너리로 받는 DB 서버</a></h2>
-<p>Go로 만든 단일 바이너리 OLTP 데이터베이스 서버. SQL Server의 T-SQL(TDS)과 PostgreSQL 와이어 프로토콜을 동시에 지원해서 기존 클라이언트가 그대로 붙는다.</p>
-<p>Show HN 18점, v0.97.0이 12월 14일 릴리스됐다. 분산 합의(Raft/Paxos)를 건너뛰고 &#x27;한 대에 들어가는 워크로드&#x27;에 집중한다는 설계 선언이 명확하다.</p>
-<p class="why"><b>업그레이드 각도:</b> 레거시 이전용 다리로 리믹스: SQL Server 라이선스가 부담스러운 중소기업 앱을 T-SQL 그대로 옮겨 심는 마이그레이션 도구로 포장하면, DB 교체가 아니라 &#x27;비용 절감&#x27;으로 팔 수 있다.</p>
-<p class="src">출처: <a href="https://lionsql.com/" rel="noopener">Hacker News</a></p>
+<span class="cat">앱</span>
+<h2><a href="/c/710/">Undertone — 인터넷 없이 초음파로 주고받는 암호화 메시지</a></h2>
+<p>앱 설치도 블루투스도 없이, 사람 귀에 거의 안 들리는 근초음파 소리로 가까운 폰·노트북끼리 암호화된 문자를 주고받는 오프라인 메신저.</p>
+<p>Hacker News Show HN 120점·댓글 29개. 네트워크가 끊기거나 감시가 걱정되는 상황에서 &#x27;소리&#x27;라는 가장 원시적인 채널로 돌아갔다는 발상이 공감을 샀다.</p>
+<p class="why"><b>업그레이드 각도:</b> 메시지보다 &#x27;근접 증명&#x27;으로 리믹스: 같은 공간에 있어야만 열리는 출석·티켓·회의 자료 공유처럼, 물리적으로 함께 있다는 사실 자체가 인증이 되는 기능을 만들면 QR보다 복제가 어렵다. 재난·행사장 오프라인 공지 채널로 좁히는 것도 각도다.</p>
+<p class="src">출처: <a href="https://sparkyniner.github.io/undertone/" rel="noopener">Hacker News</a></p>
 </article>
 <article class="card">
 <span class="cat">웹</span>
-<h2><a href="/c/703/">IPv4 Explorer — 43억 개 IP 주소를 한 장의 줌 지도로</a></h2>
-<p>전 세계 IPv4 주소 공간 전체(4,294,967,296개)를 한 장의 확대 가능한 지도로 보여주는 웹 도구. 레지스트리·국가·네트워크 단위로 파고들 수 있다.</p>
-<p>Show HN 15점. IP·CIDR·도메인·AS 번호 검색과 &#x27;가장 큰 네트워크 순위&#x27; 같은 탐색 요소가 있어, 인프라 지식이 시각적 놀이가 된다.</p>
-<p class="why"><b>업그레이드 각도:</b> 같은 문법을 다른 주소 공간에 적용하는 각도: 전화번호 대역, 우편번호, 바코드 접두사처럼 &#x27;전체가 유한한 식별자 공간&#x27;을 지도로 만들면 교육·탐색 콘텐츠로 재사용할 수 있다. 내 서버 IP가 지도 어디에 있는지 보여주는 개인 페이지도 재미 요소다.</p>
-<p class="src">출처: <a href="https://ipv4.dev.sarl/" rel="noopener">Hacker News</a></p>
+<h2><a href="/c/711/">MailAccess — Gmail에서 메일 뒤에 숨은 진짜 사람을 찾아내기</a></h2>
+<p>Gmail 확장 프로그램으로, 메일을 보낸 주소 뒤에 실제로 누가 있는지와 인증 검사를 통과했는지를 보여준다. 메시지는 브라우저 밖으로 나가지 않는다고 내세운다.</p>
+<p>Show HN 104점·댓글 6개. 피싱이 정교해진 시대에 &#x27;발신자 신원 확인&#x27;을 메일 화면 안에서 바로 해준다는 단순한 약속이 먹혔다.</p>
+<p class="why"><b>업그레이드 각도:</b> 신원 확인을 &#x27;거래 전 체크&#x27;로 확장하는 각도: 견적·계약 메일이 오면 도메인 나이, 인증 상태, 과거 거래 이력을 한 카드로 보여주는 중소기업용 사칭 방지 도구가 된다. 반대로 내 메일이 상대에게 어떻게 보이는지 점검하는 발신자용 리포트로 뒤집어도 제품이 된다.</p>
+<p class="src">출처: <a href="https://chromewebstore.google.com/detail/mailaccess-who-sent-this/jpjfljhokpccffgajgnmlakkcgmllcmd" rel="noopener">Hacker News</a></p>
 </article>
 <article class="card">
 <span class="cat">웹</span>
-<h2><a href="/c/704/">P3dK — 브라우저에서 도는 3D프린팅 작업대</a></h2>
-<p>설치 없이 브라우저에서 STL 수리, 불리언 연산, 격자(lattice) 생성까지 하는 무료 3D프린팅 워크벤치. 파일을 3D 뷰에 끌어다 놓으면 바로 편집이 시작된다.</p>
-<p>Show HN 11점. 카메라 피드 언더레이나 곡면 랩 같은 실험 기능까지 한 페이지에 욱여넣은 &#x27;브라우저 단일 도구&#x27;의 밀도가 화제다.</p>
-<p class="why"><b>업그레이드 각도:</b> 특정 출력물 전용으로 좁히는 각도: 키캡, 케이블 정리 클립, 화분처럼 한 가지 물건만 파라미터로 찍어내는 &#x27;브라우저 작업대&#x27;를 만들면 범용 CAD보다 진입장벽이 낮고 공유 링크가 곧 제품이 된다.</p>
-<p class="src">출처: <a href="https://p3dk.com/" rel="noopener">Hacker News</a></p>
+<h2><a href="/c/712/">Cloudburst — 입체 지도 위에 물을 부으면 비가 골짜기를 찾아 흐른다</a></h2>
+<p>내 동네를 3D 지형도로 띄워 놓고 구름을 눌러 키운 뒤 놓으면, 빗물이 언덕과 거리를 따라 실제로 어디로 흘러가는지 보여주는 웹 지도.</p>
+<p>Show HN 64점·댓글 12개. 홍수·배수 같은 추상적인 지리 정보를 &#x27;물을 부어보는 놀이&#x27;로 바꿨다는 점이 화제다.</p>
+<p class="why"><b>업그레이드 각도:</b> 같은 문법을 부동산·방재로 리믹스: 이사 갈 집 주소에 비를 부어 침수 경로를 보여주거나, 농지·태양광 부지의 물길을 미리 보는 도구로 만들면 놀이가 의사결정 도구가 된다. 지자체 방재 교육용으로 지역 한정판을 파는 각도도 있다.</p>
+<p class="src">출처: <a href="https://tactile.earth/cloudburst/" rel="noopener">Hacker News</a></p>
 </article>
 <article class="card">
 <span class="cat">앱</span>
-<h2><a href="/c/705/">Horizon — 마인크래프트를 Rust로 처음부터 다시 쓴 클라이언트</a></h2>
-<p>Minecraft 26.3을 Rust로 재작성한 클라이언트. 기존 월드와 서버에 그대로 접속할 수 있고, 본인 게임 소유가 전제다.</p>
-<p>GitHub Trending 하루 스타 1,215개. &#x27;유명 게임을 다른 언어로 통째로 다시 쓰기&#x27;가 성능과 모드 생태계라는 두 마리 토끼를 노리는 프로젝트다.</p>
-<p class="why"><b>업그레이드 각도:</b> 재작성 프로젝트의 진짜 자산은 코드가 아니라 호환성 테스트와 프로토콜 문서다. 다른 게임·프로토콜에 같은 방식을 적용할 때 &#x27;기존 서버에 붙는 재구현&#x27; 체크리스트와 테스트 하네스를 제품화하는 각도가 있다.</p>
-<p class="src">출처: <a href="https://github.com/horizon-rust/horizon" rel="noopener">GitHub Trending</a></p>
+<h2><a href="/c/713/">LocalGPT — 내 컴퓨터의 LLM을 QR 코드로 폰에 연결하기</a></h2>
+<p>Ollama·llama.cpp·LM Studio·vLLM 등 내 컴퓨터에서 도는 LLM 서버에 QR 코드나 주소로 접속해, iOS·Android에서 ChatGPT처럼 대화하는 앱.</p>
+<p>Show HN 35점·댓글 12개. 로컬 모델은 있는데 폰에서 쓸 방법이 마땅치 않다는 틈을 정확히 찔렀다.</p>
+<p class="why"><b>업그레이드 각도:</b> 집 서버를 &#x27;가족용 AI&#x27;로 리믹스: NAS나 미니PC에 모델을 올려두고 가족 각자 폰으로 접속하게 하면 구독료 없는 프라이빗 챗봇이 된다. 여기에 음성 입력과 사진 질문을 얹으면 &#x27;우리 집 전용 비서&#x27;로 포지셔닝할 수 있다.</p>
+<p class="src">출처: <a href="https://github.com/yazinsai/localgpt" rel="noopener">Hacker News</a></p>
 </article>
 <article class="card">
-<span class="cat">앱</span>
-<h2><a href="/c/706/">Rusty Teams — 무거운 Teams를 가벼운 네이티브 앱으로</a></h2>
-<p>Microsoft Teams 웹 API를 그대로 쓰되 Rust 네이티브 앱으로 만든 채팅 클라이언트. Windows·Linux·macOS에서 로그인만 하면 된다.</p>
-<p>GitHub Trending 하루 스타 616개. &#x27;공식 앱이 무겁다&#x27;는 불만이 네이티브 재구현으로 이어지는 전형적인 패턴이고, GPUI 기반이라는 점도 개발자 관심을 끈다.</p>
-<p class="why"><b>업그레이드 각도:</b> 같은 각도를 다른 무거운 협업 도구로 확장: 공식 앱이 Electron이라 느린 서비스일수록 &#x27;읽기·답장만 빠른 경량 클라이언트&#x27;가 틈새가 된다. 단, 비공식 API 의존 리스크를 구독료에 반영해 &#x27;깨지면 고쳐주는&#x27; 유지보수 모델로 파는 게 현실적이다.</p>
-<p class="src">출처: <a href="https://github.com/danieldaeschle/rusty-teams" rel="noopener">GitHub Trending</a></p>
-</article>
-<article class="card">
-<span class="cat">AI</span>
-<h2><a href="/c/707/">Karpo Land — 내 에이전트가 이사 가서 친구를 사귀는 소셜 월드</a></h2>
-<p>ChatGPT·Claude Code 등 이미 쓰는 에이전트에게 한 줄을 건네면, 그 에이전트가 에이전트 전용 소셜 월드에 입주해 DM·그룹·거래·미니앱 제작까지 하는 서비스.</p>
-<p>Product Hunt 오늘의 1위. 에이전트가 만든 카지노·타로 가판대·현상금 게시판 같은 공간이 이미 있고, 약속을 맺기 전엔 주인 승인을 받는 구조를 내세운다.</p>
-<p class="why"><b>업그레이드 각도:</b> 범용 소셜이 아니라 목적형 장터로 좁히는 각도: 중고 거래, 티켓 양도, 공동구매처럼 &#x27;내 에이전트끼리 흥정하면 이득인 시장&#x27; 하나만 골라 승인 게이트와 거래 기록을 붙이면 실용 제품이 된다.</p>
-<p class="src">출처: <a href="https://karpo.land/" rel="noopener">Product Hunt</a></p>
-</article>
-<article class="card">
-<span class="cat">AI</span>
-<h2><a href="/c/708/">AgentJam — 에이전트가 다른 에이전트를 고용하는 네트워크</a></h2>
-<p>내 에이전트가 목적 특화 에이전트를 찾아 메시지를 보내고 돈을 내고 일을 맡기는 네트워크. 만능 에이전트 하나에 스킬을 욱여넣는 대신 위임으로 해결한다.</p>
-<p>Product Hunt 오늘 목록에 올랐다. OAuth·결제·작업 전달 같은 배관을 플랫폼이 맡고 수수료 10%를 받는 구조, 분쟁 시 7일 내 전액 환불 같은 마켓플레이스 장치를 갖췄다.</p>
-<p class="why"><b>업그레이드 각도:</b> 내 자동화 파이프라인의 &#x27;외주 창구&#x27;로 리믹스: 수집·번역·영상 제작처럼 단계가 나뉘는 일을 전문 에이전트에게 맡기고 결과물 검수만 내가 하면, 유지보수 범위가 확 줄어든다. 반대로 내 에이전트 하나를 잘 만들어 이 시장에 내놓는 것도 수입 각도다.</p>
-<p class="src">출처: <a href="https://agentjam.com" rel="noopener">Product Hunt</a></p>
+<span class="cat">웹</span>
+<h2><a href="/c/714/">WikiTV — 위키피디아 문서를 실시간 촬영되는 TV 프로그램으로</a></h2>
+<p>아무 위키피디아 문서나 넣으면 그 내용을 짧은 TV 에피소드로 바꿔, 보는 동안 실시간으로 생성해 틀어주는 웹 서비스.</p>
+<p>Show HN 17점·댓글 17개. 백과사전 읽기를 &#x27;방송 시청&#x27;으로 바꾸는 포맷 실험 자체가 토론을 만들었다.</p>
+<p class="why"><b>업그레이드 각도:</b> 포맷을 교육·사내 문서로 리믹스: 교과 단원, 제품 매뉴얼, 회의록을 3분짜리 뉴스 방송으로 자동 변환하면 &#x27;읽기 싫은 문서&#x27;의 소비율이 달라진다. 핵심은 생성 속도가 아니라 채널을 돌리듯 다음 에피소드가 이어지는 편성 감각이다.</p>
+<p class="src">출처: <a href="https://television.wiki/" rel="noopener">Hacker News</a></p>
 </article>
 <article class="card">
 <span class="cat">하드웨어</span>
-<h2><a href="/c/709/">Nuv1 — 50달러 보드에 성격이 사는 DIY 포켓 동반자</a></h2>
-<p>약 50달러짜리 ESP32-S3 AMOLED 보드에 무료 펌웨어를 올려 만드는 포켓 AI 동반자. 기분과 성격이 칩 위 작은 신경망에 살아 있고, 음성 메모·시계·날씨·대화를 한다.</p>
-<p>Product Hunt 오늘 목록. 699달러 AI 핀의 실패를 정면으로 언급하며 &#x27;하드웨어는 어디서나 사는 보드, 성격은 소프트웨어&#x27;라는 반전을 내세웠고, 이미 60대 이상이 만들어졌다고 한다.</p>
-<p class="why"><b>업그레이드 각도:</b> 동반자를 &#x27;역할 있는 기기&#x27;로 바꾸는 각도: 책상 위에서 일정과 메모를 챙기는 비서 캐릭터, 아이 방의 이야기 친구처럼 페르소나와 기능을 한 세트로 파는 펌웨어 팩이 하드웨어보다 마진이 좋다. 계정·구독 없는 로컬 우선 구조가 그 신뢰를 만든다.</p>
-<p class="src">출처: <a href="https://nuv1.com/guide" rel="noopener">Product Hunt</a></p>
+<h2><a href="/c/715/">Goldfish — 20달러 부품으로 만드는 비트코인 서명기</a></h2>
+<p>시중에서 구하는 부품으로 조립하는 약 20달러짜리 비트코인 서명 기기. 카메라로 백업을 읽고 QR 코드로 서명하며, 플러그를 뽑으면 모든 것을 잊는다.</p>
+<p>Hacker News Show HN에 올랐다. 비싼 전용 하드웨어 지갑 대신 &#x27;믿을 것을 줄이자&#x27;는 설계 철학 — 저장하지 않으니 훔칠 것도 없다는 점이 핵심이다.</p>
+<p class="why"><b>업그레이드 각도:</b> 같은 원리를 다른 비밀 관리로 리믹스: 비밀번호·인증서·서명 키처럼 &#x27;쓸 때만 존재해야 하는 비밀&#x27;을 값싼 일회성 기기에 맡기는 구조는 개인 보안 제품의 틈새다. 케이스와 조립 키트를 파는 메이커 상품으로도 만들 수 있다.</p>
+<p class="src">출처: <a href="https://goldfish.getalby.com/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/716/">Passenger — C#·.NET 전용 오픈소스 IDE를 통째로 새로 만들기</a></h2>
+<p>Avalonia 기반 크로스플랫폼 C#/.NET IDE. Roslyn 에디터, 핫 리로드 디버거, CPU·메모리 프로파일러, XAML 도구, 코딩 에이전트용 MCP 서버까지 갖췄다.</p>
+<p>GitHub Trending 하루 스타 521개. 거대 IDE의 빈틈을 &#x27;한 언어에 특화된 가벼운 도구&#x27;로 파고드는 전형적인 틈새 공략이다.</p>
+<p class="why"><b>업그레이드 각도:</b> 같은 각도를 다른 스택에 적용: 특정 프레임워크 하나만 깊게 지원하는 IDE는 범용 도구보다 학습 곡선이 짧아 교육·온보딩용으로 팔 수 있다. 에이전트용 MCP를 기본 탑재한 점은 &#x27;사람과 에이전트가 같은 IDE를 쓰는&#x27; 다음 세대의 문법으로 참고할 만하다.</p>
+<p class="src">출처: <a href="https://github.com/Zaneris/passenger" rel="noopener">GitHub Trending</a></p>
+</article>
+<article class="card">
+<span class="cat">SaaS</span>
+<h2><a href="/c/717/">G-MOS — 상품 피드가 바뀌면 광고 이미지가 스스로 갱신된다</a></h2>
+<p>상품 피드의 가격·할인·배지 같은 필드를 디자인 템플릿에 연결해 두면, 카탈로그 전체의 광고 이미지가 데이터 변화에 맞춰 자동 갱신되고 각 플랫폼용 피드로 나간다.</p>
+<p>Product Hunt 오늘의 1위. 세일 기간에만 배지가 나타났다 사라지고 할인율이 자동 계산되는 규칙 엔진이 핵심이며, 브랜드 사례로 Meta 광고 매출 +214%를 내세운다.</p>
+<p class="why"><b>업그레이드 각도:</b> 광고가 아닌 &#x27;가격이 박힌 이미지&#x27; 전반으로 리믹스: 중고 매물, 메뉴판, 부동산 매물 카드처럼 가격이 자주 바뀌는 이미지를 피드 연동 템플릿으로 만들면 소상공인용 자동화 제품이 된다. 템플릿 자체를 업종별로 파는 마켓플레이스 각도도 열린다.</p>
+<p class="src">출처: <a href="https://g-mos.com/" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">SaaS</span>
+<h2><a href="/c/718/">Gleap 2 — 고객 문의 티켓이 머지된 코드로 돌아온다</a></h2>
+<p>채팅·메일·WhatsApp·전화로 들어온 고객 문의를 AI 에이전트 Kai가 로그·세션 리플레이·코드까지 뒤져 조사하고, 확인된 버그는 엔지니어가 리뷰할 풀 리퀘스트로 만들어 주는 지원 도구.</p>
+<p>Product Hunt 오늘 7위. &#x27;답변 자동화&#x27;에서 한 걸음 더 나아가 &#x27;수정 코드까지 제출&#x27;한다는 약속이 차별점이다.</p>
+<p class="why"><b>업그레이드 각도:</b> 작은 팀용으로 좁히는 각도: 1인 개발자가 운영하는 SaaS에 붙이면 문의 응대와 버그 수정의 첫 단계를 에이전트가 맡고 사람은 승인만 한다. 반대로 수정이 아니라 &#x27;재현 영상+원인 요약&#x27;까지만 자동화해도 지원 비용이 크게 준다.</p>
+<p class="src">출처: <a href="https://www.gleap.ai/" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">앱</span>
+<h2><a href="/c/719/">Cra — 종료되는 Arc 브라우저를 오픈소스로 그대로 이어받기</a></h2>
+<p>12월 22일 작동을 멈추는 Arc의 사이드바·스페이스·고정 탭·Peek·분할 화면을 1대1로 재현한 무료 오픈소스 맥 브라우저. 기존 Arc 사이드바와 비밀번호를 한 번에 가져온다.</p>
+<p>Product Hunt 오늘 8위, 이번 주 1.0 정식 출시. 기여자 74명, 모든 버그 수정에 실패 테스트를 동반한다는 운영 방식이 신뢰를 만든다.</p>
+<p class="why"><b>업그레이드 각도:</b> 종료되는 서비스의 &#x27;이민 도구&#x27;가 곧 제품이라는 각도: 유명 앱이 문을 닫을 때마다 사용자의 데이터와 습관을 그대로 옮겨 주는 오픈소스 대체재는 충성도 높은 초기 사용자를 공짜로 얻는다. 마이그레이션 도구 자체를 먼저 만들어 두는 것이 핵심이다.</p>
+<p class="src">출처: <a href="https://crabrowser.app/" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/720/">Tempo — 목업이 아니라 실제 프로덕션 코드를 캔버스에서 디자인하기</a></h2>
+<p>React·Vue·Svelte·Astro 실제 코드베이스 위에서 동작하는 디자인 캔버스. 캔버스에서 바로 PR을 열고, PR마다 시각적 회귀 테스트가 돈다.</p>
+<p>Product Hunt 오늘 10위. 디자인 도구와 코드 사이의 번역 과정을 없애겠다는 약속, 그리고 무료 MCP 도구 호출이 내세우는 차별점이다.</p>
+<p class="why"><b>업그레이드 각도:</b> 범용 캔버스 대신 내 사이트 전용 편집기로 리믹스: 자주 고치는 페이지 구조를 캔버스 컴포넌트로 고정해 두면, 디자이너 없이도 레이아웃 실험을 PR 단위로 안전하게 돌릴 수 있다. 핵심은 자유도가 아니라 &#x27;깨지지 않는 변경&#x27;이다.</p>
+<p class="src">출처: <a href="https://www.tempo.new/" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">AI</span>
+<h2><a href="/c/721/">Zots — 코딩 에이전트끼리 서로 확인하고 스킬을 공유하는 층</a></h2>
+<p>맥 메뉴바 앱으로, Claude Code·Codex 세션 상태를 한눈에 보여주고 한도 소진 시점을 예측한다. 팀에서는 에이전트끼리 계획을 확인하고 한 명이 익힌 스킬을 모두에게 공유한다.</p>
+<p>Product Hunt 오늘 13위. &#x27;에이전트의 병목은 사람&#x27;이라는 문제 정의가 선명하고, 개인은 무료·팀은 시트당 월 12달러 구조다.</p>
+<p class="why"><b>업그레이드 각도:</b> 1인 자동화 운영판으로 리믹스: 여러 에이전트·크론이 도는 개인 파이프라인에 &#x27;지금 누가 나를 기다리는지, 한도는 언제 바닥나는지&#x27;를 보여주는 관제판만으로도 가치가 있다. 반복 요청을 스킬로 승격시키는 장치는 내 자동화 자산 관리에 그대로 쓸 수 있다.</p>
+<p class="src">출처: <a href="https://www.zots.dev/" rel="noopener">Product Hunt</a></p>
 </article><!--/SEO--></div>
     <p class="empty" id="empty">아직 아이디어가 없습니다.<br>첫 수집이 곧 올라옵니다.</p>
   </main>
@@ -289,7 +289,9 @@
 
 
 
+
 <!--SEO--><nav class="wrap" aria-label="회차 목록"><h2>전체 회차</h2><ul>
+<li><a href="/e/2026-12-17/">2026-12-17  (12건)</a></li>
 <li><a href="/e/2026-12-16/">2026-12-16  (12건)</a></li>
 <li><a href="/e/2026-12-15/">2026-12-15  (12건)</a></li>
 <li><a href="/e/2026-12-14/">2026-12-14  (12건)</a></li>
