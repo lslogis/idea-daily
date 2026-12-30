@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AmaFloat — 양자화 없이 35B 모델을 4GB 노트북 GPU에서, 가중치를 무손실로 33% 압축</title>
+<meta name="description" content="BF16 가중치를 비트 단위로 정확히 유지하면서 약 33% 작게 압축하고 CUDA 추론까지 하는 Rust 오픈소스다.">
+<link rel="canonical" href="https://idea.protocolgaia.com/c/883/">
+<meta name="robots" content="noindex, follow">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">데일리 아이디어</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<article class="card">
+<span class="cat">AI</span>
+<h2>AmaFloat — 양자화 없이 35B 모델을 4GB 노트북 GPU에서, 가중치를 무손실로 33% 압축</h2>
+<p>BF16 가중치를 비트 단위로 정확히 유지하면서 약 33% 작게 압축하고 CUDA 추론까지 하는 Rust 오픈소스다.</p>
+<p>Hacker News Show HN 26점·댓글 13개, GitHub 스타 약 208개, Apache-2.0. 양자화로 품질을 깎는 대신 무손실 압축으로 메모리를 줄여, 4GB 노트북 GPU에서 Qwen4-35B-A3B를 돌린 사례를 공개했다.</p>
+<p class="why"><b>업그레이드 각도:</b> 품질을 깎지 않는 압축을 리믹스: 모델만이 아니라 의료 영상·설계 도면·법적 기록처럼 한 비트도 바꾸면 안 되는 데이터를 무손실로 줄이면, 저장 비용과 전송 시간을 동시에 아낀다. 반대로 실행 장소를 리믹스해, 작은 GPU 장비에 큰 모델을 얹는 패키지로 만들면 클라우드 없이 현장에서 도는 AI 단말이 된다.</p>
+<p class="src">출처: <a href="https://github.com/AmaLS367/AmaFloat" rel="noopener">Hacker News</a></p>
+</article>
+<p><a href="/e/2026-12-31/">이 회차 전체 보기</a></p>
+<footer>데일리 아이디어 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
