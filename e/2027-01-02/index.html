@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>데일리 아이디어 2027-01-02 </title>
+<meta name="description" content="전 세계에서 새로 나온 프로젝트·아이디어를 모아 업그레이드 각도와 함께 전하는 사이트.">
+<link rel="canonical" href="https://idea.protocolgaia.com/e/2027-01-02/">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">데일리 아이디어</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<h1>데일리 아이디어 —  (2027-01-02)</h1>
+<p class="meta">2027-01-02 · 12건</p>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/901/">OoOpsie — CPU가 명령을 순서 바꿔 실행하는 걸 한 사이클씩 눈으로 본다</a></h2>
+<p>실제 기계 코드를 시뮬레이션 CPU에서 돌리며, 명령이 서로 추월하고 분기를 예측하다 틀리는 과정을 한 클록씩 멈춰 보는 브라우저 도구다.</p>
+<p>Show HN 127점·댓글 87개로 오늘 HN 최상위. 1967년 IBM 360/91부터 Zen 5까지 코어 34종을 골라 비교할 수 있고, 잘못 예측한 길의 명령이 실제로 실행돼 캐시를 건드리는 바람에 Spectre·Meltdown 예제까지 시뮬레이터 안에서 재현된다. 제작자는 코드 대부분을 Claude가 썼고 자신은 설계와 검증을 맡았다고 밝힌다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;보이지 않는 순서를 장면으로&#x27;를 리믹스: CPU만이 아니라 비동기 작업·배차·정산처럼 순서가 뒤섞이는 시스템도 한 단계씩 멈춰 보며 &#x27;어느 일이 어느 일을 추월했나&#x27;를 보여주면, 로그를 읽는 디버깅이 눈으로 확인하는 디버깅으로 바뀐다. 반대로 틀린 예측의 흔적을 리믹스해, 취소된 작업이 남긴 캐시·파일·알림 같은 부작용을 표시하면 &#x27;취소했는데 왜 흔적이 남았나&#x27;를 설명하는 도구가 된다.</p>
+<p class="src">출처: <a href="https://ooopsie.dev/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">웹</span>
+<h2><a href="/c/902/">Big Wide — RSS에 답글 버튼을 달아, 플랫폼 없는 소셜 네트워크로</a></h2>
+<p>이미 있는 RSS 피드를 확장해 답글·좋아요·프로필·토론 그룹을 피드 리더 안에서 주고받는 탈중앙 소셜 네트워크 구상이다.</p>
+<p>Show HN 115점·댓글 33개. 첫 리더인 Downread에서 팔로우·게시·답글·반응·알림이 이미 되고, WordPress 플러그인과 댓글·반응용 rssmention, 초안 명세까지 공개돼 있다. 글과 커뮤니티가 내 사이트에 남고 플랫폼이 중간에 끼지 않는 게 핵심 주장이다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;이미 깔린 배관 위에 소셜 얹기&#x27;를 리믹스: 새 앱을 만들게 하는 대신 블로그·뉴스레터·팟캐스트처럼 이미 발행 중인 채널에 답글·반응만 얹으면, 독자를 옮기지 않고 대화를 되찾아올 수 있다. 반대로 소유권을 리믹스해, 내 도메인이 곧 핸들이고 피드가 곧 프로필인 구조를 회사 공지·동호회 게시판에 적용하면 플랫폼이 문을 닫아도 기록이 남는다.</p>
+<p class="src">출처: <a href="https://bigwide.net/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">앱</span>
+<h2><a href="/c/903/">Cadence — 12개월을 벽 달력 한 화면에, 스크롤 없이 연간 계획</a></h2>
+<p>1월부터 12월까지를 31열짜리 연속 격자 하나로 펼쳐, 창 크기에 맞춰 스크롤 없이 한 해 전체를 보는 윈도우용 로컬 연간 플래너다.</p>
+<p>Show HN 107점·댓글 30개, GitHub 스타 83개. 날짜 칸을 클릭해 일정을 만들고 드래그로 월 경계를 넘는 기간을 잡으며, 일정 띠를 끌어 이동·크기 조절한다. 계정도 외부 서비스도 없이 SQLite에 로컬 저장하고 JSON으로 내보내기·복원이 된다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;전체를 한 화면에&#x27;를 리믹스: 달력만이 아니라 재고·차량 정비·계약 만료처럼 한 해 단위로 봐야 패턴이 보이는 것을 31열 격자로 펼치면, 월별 목록에서는 안 보이던 몰림과 빈틈이 드러난다. 반대로 로컬 우선 구조를 리믹스해, 민감한 연간 계획을 서버 없이 파일 하나로 들고 다니며 백업만 JSON으로 남기는 방식은 작은 조직의 일정표에도 그대로 쓸 수 있다.</p>
+<p class="src">출처: <a href="https://github.com/ianchitdas/Cadence" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">AI</span>
+<h2><a href="/c/904/">Skope — 코딩 에이전트에게 &#x27;예쁘게 만들어&#x27; 대신 취향 있는 참고작을 검색하게</a></h2>
+<p>사람이 하나씩 승인한 웹사이트·앱 화면·인터랙션·런칭 영상 라이브러리를, 에이전트가 만들기 전에 MCP로 검색해 참고하는 디자인 자료실이다.</p>
+<p>Product Hunt 오늘 런칭 1위. Claude Code·Codex·Cursor를 MCP로 연결하면 에이전트가 막연한 지시 대신 실제 작업물에서 출발하고, 모든 조각에 만든 사람 이름과 원본 링크가 붙는다. 계정 없이 무료로 둘러볼 수 있고, 마음에 든 디자인을 저장해 에이전트가 그 취향을 쓰게 할 수도 있다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;취향을 검색 가능한 자료로&#x27;를 리믹스: 디자인만이 아니라 글쓰기·견적서·공지문처럼 &#x27;좋은 예&#x27;를 봐야 품질이 오르는 산출물마다 승인된 참고작 묶음을 에이전트에게 검색하게 하면, 프롬프트를 길게 쓰는 것보다 결과가 안정된다. 반대로 출처 표기를 리믹스해, 참고한 원본과 만든 사람을 결과물 옆에 남기는 방식은 AI가 남의 작업을 베끼는 문제를 줄이는 기본 장치가 된다.</p>
+<p class="src">출처: <a href="https://skope.fyi/" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">하드웨어</span>
+<h2><a href="/c/905/">Kelvin — 회로기판을 손으로도, 프롬프트로도 설계하는 오픈소스 PCB 편집기</a></h2>
+<p>KiCad 10 파일을 그대로 읽고 쓰는 Rust제 PCB 편집기로, 에이전트 모드에서는 Claude Code나 Codex가 회로도 그리기·부품 고르기·배선·케이스 설계까지 돕는다.</p>
+<p>Product Hunt 오늘 런칭 6위. 여섯 개 보기를 한 창에 모으고 로컬 MCP 서버를 내장해 에이전트가 프로젝트를 편집하고 검사를 돌리고 결과를 렌더링할 수 있다. GPL 오픈소스에 계정·구독이 없고 오프라인으로 동작하지만, 아직 베타라 제작 전에는 KiCad에서 다시 검사하라고 경고한다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;기존 파일 형식을 그대로, 에이전트만 얹기&#x27;를 리믹스: 새 포맷으로 갈아타게 하지 않고 이미 쓰는 파일(엑셀·CAD·회계 파일)을 읽고 쓰는 편집기에 에이전트 통로만 열면, 도입 장벽 없이 자동화를 붙일 수 있다. 반대로 하드웨어 진입장벽을 리믹스해, 소프트웨어처럼 프롬프트로 시제품 보드를 뽑는 흐름이 되면 &#x27;아이디어는 있는데 회로 설계를 못 한다&#x27;는 병목이 사라진다.</p>
+<p class="src">출처: <a href="https://github.com/hridaya423/kelvin" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">웹</span>
+<h2><a href="/c/906/">PhotoBomb3D — 사진 한 장을 인쇄해 접으면 3D 종이 큐브가 된다</a></h2>
+<p>이미지를 종이 물폭탄(오리가미 큐브) 전개도에 맞게 배치해, 인쇄하고 접으면 사진이 입체 큐브 겉면에 그대로 나타나는 웹 도구다.</p>
+<p>Show HN 54점·댓글 5개. 친구 얼굴을 큐브로 접어 선물한 데서 출발해, 마인크래프트 블록·머리 연동과 360도 이미지 투영, 처음 접는 사람을 위한 접기 애니메이션까지 넣었다. 데스크톱과 모바일 브라우저 모두에서 동작한다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;디지털 이미지를 접는 물건으로&#x27;를 리믹스: 사진만이 아니라 로고·QR·제품 정보를 전개도에 얹으면 인쇄물 한 장이 포장 상자이자 안내판이 된다. 반대로 전개도 계산을 리믹스해, 평면 인쇄로 입체를 만드는 방식을 명함·초대장·매장 POP에 적용하면 3D 프린터 없이도 손에 잡히는 결과물을 만들 수 있다.</p>
+<p class="src">출처: <a href="https://henrygetz.github.io/PhotoBomb3D/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">앱</span>
+<h2><a href="/c/907/">Manicule — 글만 쓰면 번호·인용·목차·그림은 알아서 그리는 로컬 조판 스튜디오</a></h2>
+<p>에세이·보고서·논문을 쓰는 동안 장 번호, 인용, 참고문헌, 목차, 페이지 번호와 도표 캡션을 규칙으로 자동 생성하는 무료 글쓰기 앱이다.</p>
+<p>Show HN 33점·댓글 15개. 계정도, AI도, 인터넷도, 가격도 없다고 내세우며 브라우저와 윈도우·맥·리눅스에서 오프라인으로 돈다. 타이핑·삭제·붙여넣기를 기록하는 Proof 기능으로 &#x27;내가 직접 썼다&#x27;를 재생해 보여줄 수 있고, Word 내보내기와 인쇄용 PDF를 지원한다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;지루한 마무리를 규칙으로&#x27;를 리믹스: 글만이 아니라 견적·점검표·보고 양식처럼 번호와 참조가 어긋나기 쉬운 문서에 자동 번호·자동 목차를 붙이면, 수정할 때마다 손으로 맞추는 일이 사라진다. 반대로 작성 과정 기록을 리믹스해, 결과물만이 아니라 만들어진 과정을 파일 옆에 남기는 방식은 AI 시대에 &#x27;사람이 쓴 글&#x27;의 증거로 쓸 수 있다.</p>
+<p class="src">출처: <a href="https://vnymay.github.io/Manicule/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">웹</span>
+<h2><a href="/c/908/">VectorRabbit — PNG를 브라우저 안에서 편집 가능한 SVG로, 사진은 내 기기를 떠나지 않는다</a></h2>
+<p>PNG·JPG·WebP 이미지를 매끄러운 도형으로 추적해, 색을 바꾸고 그룹을 나눠 편집할 수 있는 SVG로 바꾸는 무료 오픈소스 변환기다.</p>
+<p>Show HN 27점·댓글 3개. 같은 색 도형을 이름 있는 그룹으로 자동 묶고, 부드러운 음영은 편집 가능한 그라디언트로 바꾸며, 계정·워터마크·횟수 제한이 없다. MIT 라이선스이고 와이파이를 꺼도 동작하며 작업은 브라우저에 저장된다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;업로드 없는 변환&#x27;을 리믹스: 이미지만이 아니라 문서·음성·표처럼 민감한 파일 변환을 브라우저 안에서 끝내면, 서버 비용과 개인정보 전송이 동시에 사라진다. 반대로 이름 있는 그룹을 리믹스해, 변환 결과에 &#x27;이마·왼쪽 귀&#x27; 같은 의미 있는 이름을 붙여두면 나중에 에이전트나 디자이너가 특정 부분만 골라 고칠 수 있는 자산이 된다.</p>
+<p class="src">출처: <a href="https://off-by-some.github.io/VectorRabbit/" rel="noopener">Hacker News</a></p>
+</article>
+<article class="card">
+<span class="cat">앱</span>
+<h2><a href="/c/909/">Spotyum — 음식 영상에서 본 그 요리, 이름 찾고 주문하거나 레시피까지</a></h2>
+<p>인스타그램·틱톡·유튜브 음식 영상을 공유하면 등장하는 요리 이름을 알아내고, 배달 앱에서 그 요리를 검색한 상태로 열어주거나 레시피와 장보기 목록을 주는 앱이다.</p>
+<p>Product Hunt 오늘 런칭 8위. 학생 개발자의 첫 런칭으로, 무료에 계정·광고가 없고 하루 12번까지 찾을 수 있으며 14개국에서 동작한다. 아직 안드로이드 전용이고 플레이스토어 대신 웹사이트에서 직접 내려받는다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;영상에서 바로 행동으로&#x27;를 리믹스: 음식만이 아니라 영상 속 제품·장소·운동 동작을 알아내 구매·예약·따라 하기까지 한 번에 잇는 구조는, 검색어를 몰라서 막히는 순간을 없앤다. 반대로 공유 버튼을 입구로 리믹스해, 앱을 새로 열게 하지 않고 평소 쓰는 공유 메뉴에서 시작하게 하면 설치한 앱이 실제로 쓰이는 빈도가 올라간다.</p>
+<p class="src">출처: <a href="https://spotyum.vercel.app" rel="noopener">Product Hunt</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/910/">motty — SSH·파일·포트포워딩·원격데스크톱·AI 도우미를 창 하나에</a></h2>
+<p>터미널, SFTP 파일 패널, 포트 포워딩, VNC/RDP 원격 화면과 AI 도우미·MCP를 한 네이티브 창에서 공유하는 Go제 데스크톱 SSH 클라이언트다.</p>
+<p>GitHub Trending 하루 스타 160개, 누적 스타 6,888개. 웹뷰 없이 네이티브로 돌고, Docker 이미지로는 브라우저에서도 실행돼 NAS나 헤드리스 서버에 설치 없이 쓸 수 있다. 호스트 그룹·태그, 비밀번호 금고, 세션 옆 자원 모니터까지 한 화면에 붙였다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;세션에 필요한 것을 한 창에&#x27;를 리믹스: 서버 접속만이 아니라 차량·장비·현장 단말처럼 원격으로 들여다보는 일마다 파일·화면·상태·기록을 한 창에 모으면, 도구 사이를 오가며 맥락을 잃는 일이 줄어든다. 반대로 브라우저 빌드를 리믹스해, 설치가 어려운 환경에는 같은 도구를 컨테이너 하나로 배포하는 방식은 사내 도구 보급의 마찰을 낮춘다.</p>
+<p class="src">출처: <a href="https://github.com/t8y2/motty" rel="noopener">GitHub Trending</a></p>
+</article>
+<article class="card">
+<span class="cat">AI</span>
+<h2><a href="/c/911/">MiniCPM-o 5.5 — 보고 듣고 말하면서 동시에 생각하고 도구까지 쓰는 오픈 모델</a></h2>
+<p>실시간 영상과 음성을 계속 받아들이면서 말하고, 추론하고, 도구를 호출하는 전이중(full-duplex) 옴니모달 에이전트 모델로, 가중치가 공개돼 있다.</p>
+<p>GitHub Trending 하루 스타 365개, 누적 스타 28,363개. 2026-12-29에 MiniCPM-o 5.5가 오픈소스로 공개됐고 35B-A3B MoE 구조다. M4 iPad에서 로컬 실시간 실행이 되며 메모리 사용을 42.4GiB에서 7.58GiB로 줄였다고 밝힌다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;대화하면서 일하기&#x27;를 리믹스: 음성 비서가 말을 끝낼 때까지 기다리는 대신, 현장 영상을 보며 대화하고 동시에 조회·기록 같은 도구를 돌리면 운전·작업 중 손을 못 쓰는 상황의 인터페이스가 된다. 반대로 전경·배경 분리를 리믹스해, 빠른 대화는 작은 모델이 맡고 긴 작업은 배경 에이전트에 넘기는 구조는 응답 속도와 처리 깊이를 동시에 잡는 설계로 쓸 수 있다.</p>
+<p class="src">출처: <a href="https://github.com/OpenBMB/MiniCPM-o" rel="noopener">GitHub Trending</a></p>
+</article>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2><a href="/c/912/">Yonder — 로컬에서 고치고 원격에서 실행, 최신 변경이 도착할 때까지 기다려주는 동기화</a></h2>
+<p>코드를 SSH 너머 개발 박스로 실시간 동기화하고, 명령을 실행하기 전에 최신 변경이 다 도착했는지 보장하는 도구다.</p>
+<p>Show HN 11점·댓글 3개, GitHub 스타 6개로 이제 막 나온 도구다. 변경은 보통 1초 안에 전파되고, 리눅스 커널 소스(파일 97,000개) 기준으로 저장 후 원격 명령 실행까지 1.3초로 rsync의 4.0초보다 빨랐다고 측정치를 공개했다. 기존 ssh 설정·키를 그대로 쓰고 포트를 열 필요가 없다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;최신본 보장&#x27;을 리믹스: 코드만이 아니라 설정·문서·데이터 파일을 원격에 반영한 뒤 작업을 돌리는 모든 흐름에 &#x27;다 도착한 뒤 실행&#x27;을 보장하면, 옛 파일로 돌린 헛수고가 사라진다. 반대로 원자적 교체를 리믹스해, 반쯤 쓰인 파일을 상대가 보지 못하게 하는 방식은 공유 폴더·배포 스크립트 전반에 그대로 적용할 수 있다.</p>
+<p class="src">출처: <a href="https://github.com/calebj0seph/yonder" rel="noopener">Hacker News</a></p>
+</article>
+<footer>데일리 아이디어 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>

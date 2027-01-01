@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yonder — 로컬에서 고치고 원격에서 실행, 최신 변경이 도착할 때까지 기다려주는 동기화</title>
+<meta name="description" content="코드를 SSH 너머 개발 박스로 실시간 동기화하고, 명령을 실행하기 전에 최신 변경이 다 도착했는지 보장하는 도구다.">
+<link rel="canonical" href="https://idea.protocolgaia.com/c/912/">
+<meta name="robots" content="noindex, follow">
+<style>
+:root{color-scheme:light;--paper:#f5f0e4;--card:#fbf6e9;--ink:#20201d;--muted:#5f5c54;--line:#20201d;--blue:#3c7794}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);
+font:16px/1.75 system-ui,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+.wrap{width:min(880px,100%);margin:0 auto;padding:28px 16px 64px}
+a{color:inherit}nav.top{display:flex;gap:16px;flex-wrap:wrap;font-size:14px;color:var(--muted);margin-bottom:8px}
+nav.top a{text-decoration:none}nav.top a:hover{text-decoration:underline}
+h1{font-size:clamp(24px,4.4vw,36px);line-height:1.25;letter-spacing:-.02em;margin:14px 0 8px}
+h2{font-size:20px;margin:0 0 6px;line-height:1.4}
+.meta{color:var(--muted);font-size:14px;margin:0 0 20px}
+article.card{border:2.5px solid var(--line);border-radius:14px;background:var(--card);
+padding:20px 22px;margin:0 0 22px}
+article.card p{margin:6px 0}
+article.card .why{margin-top:10px}
+article.card .src{margin-top:12px;font-size:14px}
+.cat{display:inline-block;font-size:12px;font-weight:700;border:1.5px solid var(--line);
+border-radius:999px;padding:0 9px;margin-bottom:8px;background:var(--paper)}
+footer{margin-top:48px;padding-top:16px;border-top:2px solid var(--line);color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top"><a href="/">데일리 아이디어</a><a href="https://protocolgaia.com/">Protocol Gaia</a></nav>
+<article class="card">
+<span class="cat">개발도구</span>
+<h2>Yonder — 로컬에서 고치고 원격에서 실행, 최신 변경이 도착할 때까지 기다려주는 동기화</h2>
+<p>코드를 SSH 너머 개발 박스로 실시간 동기화하고, 명령을 실행하기 전에 최신 변경이 다 도착했는지 보장하는 도구다.</p>
+<p>Show HN 11점·댓글 3개, GitHub 스타 6개로 이제 막 나온 도구다. 변경은 보통 1초 안에 전파되고, 리눅스 커널 소스(파일 97,000개) 기준으로 저장 후 원격 명령 실행까지 1.3초로 rsync의 4.0초보다 빨랐다고 측정치를 공개했다. 기존 ssh 설정·키를 그대로 쓰고 포트를 열 필요가 없다.</p>
+<p class="why"><b>업그레이드 각도:</b> &#x27;최신본 보장&#x27;을 리믹스: 코드만이 아니라 설정·문서·데이터 파일을 원격에 반영한 뒤 작업을 돌리는 모든 흐름에 &#x27;다 도착한 뒤 실행&#x27;을 보장하면, 옛 파일로 돌린 헛수고가 사라진다. 반대로 원자적 교체를 리믹스해, 반쯤 쓰인 파일을 상대가 보지 못하게 하는 방식은 공유 폴더·배포 스크립트 전반에 그대로 적용할 수 있다.</p>
+<p class="src">출처: <a href="https://github.com/calebj0seph/yonder" rel="noopener">Hacker News</a></p>
+</article>
+<p><a href="/e/2027-01-02/">이 회차 전체 보기</a></p>
+<footer>데일리 아이디어 · <a href="/">홈</a> · <a href="https://protocolgaia.com/about/">소개</a> · <a href="https://protocolgaia.com/privacy/">개인정보처리방침</a></footer>
+</div>
+</body>
+</html>
